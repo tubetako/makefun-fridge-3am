@@ -1,8 +1,9 @@
 """Write the entry image to /output/entry.png for the make.fun grader.
 
-The artwork ships in this repository as fridge.png (square, at most
-1024x1024, at most 1 MiB). This program copies its bytes into a fresh
-output file so the result is writable and readable by any user.
+The artwork ships in this repository as fridge.png: a square illustration
+of a fridge at 3 a.m., at most 1024x1024 and at most 1 MiB. This program
+copies its bytes into a fresh output file so the result is writable and
+readable by any user the grader runs as.
 """
 
 import os
